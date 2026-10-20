@@ -17,7 +17,7 @@ Each skill lives at `skills/<skill-name>/SKILL.md` and follows portable Agent Sk
 ## Repository shape
 
 - `README.md`: purpose, skill index, inspiration/attribution, install instructions for Codex and Hermes, portability note.
-- `skills/<name>/SKILL.md`: five independent portable skills.
+- `skills/<name>/SKILL.md`: five independent portable skills, each with a concise illustrative example.
 - `LICENSE`: MIT for original repository-authored material.
 - Avoid runtime code, dependencies, CI matrix, release automation, evaluation claims, and vendor-specific requirements in v1.
 

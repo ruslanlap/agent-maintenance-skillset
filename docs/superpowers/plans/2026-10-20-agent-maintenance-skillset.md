@@ -18,6 +18,7 @@
 - Preserve production behavior, safeguards, kill switches, SDK fallbacks, and local overrides.
 - Never modify live configurations or services; changes remain proposed/reviewable.
 - Do not claim measured effectiveness; testing on real tasks is a later phase.
+- Each skill includes one concise, clearly illustrative example; fictional figures are labeled and make no performance claims.
 - Hermes gets the same five skills installed in the active profile after repo publication.
 
 ---
