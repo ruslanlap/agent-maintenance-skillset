@@ -32,4 +32,4 @@ Each skill lives at `skills/<skill-name>/SKILL.md` and follows portable Agent Sk
 
 ## Delivery
 
-Publish as `ruslanlap/agent-maintenance-skills` with a credential-free HTTPS origin. Install the five skills into the active Hermes profile from the repository after publish, then confirm Hermes can load each skill. Testing against real maintenance tasks is a later phase, not a v1 success claim.
+Publish as `ruslanlap/agent-maintenance-skillset` with a credential-free HTTPS origin. Install the five skills into the active Hermes profile from the repository after publish, then confirm Hermes can load each skill. Testing against real maintenance tasks is a later phase, not a v1 success claim.
